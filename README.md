@@ -6,6 +6,8 @@ Desenvolvo firmware em C para microcontroladores como o ESP32 e o RP2040. També
 
 Concluí a **Residência Tecnológica em Desenvolvimento de Software Embarcado** pelo programa EmbarcaTech. Como projeto final, desenvolvi um gêmeo digital de um braço robótico. Criei um complemento em Python para o Blender que permite movimentar o braço físico pela interface 3D e acompanhar no modelo virtual os comandos enviados pelos botões da placa PCB.
 
+Na **Residência Tecnológica em Desenvolvimento Web3**, participo da criação de uma plataforma de inspeção e conformidade de ativos industriais. O projeto usa blockchain e contratos inteligentes para rastrear o histórico das inspeções e verificar a integridade dos registros.
+
 Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi. Atualmente, curso especialização em Mecatrônica na Unicamp.
 
 [LinkedIn](https://www.linkedin.com/in/tiago-lauriano-copelli-6803692a3/) · [Todos os repositórios](https://github.com/tiagocopelli?tab=repositories)
@@ -19,8 +21,25 @@ Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimen
 | C · Assembly Xtensa · Fortran · Object Pascal | C · FreeRTOS · Python · UDP |
 | [Ler o artigo](https://github.com/tiagocopelli/Industrial-motor-control-simulator/blob/main/Artigo_Simulador_Industrial_de_Motores.pdf) | [Ver a demonstração](https://github.com/tiagocopelli/Digital-Twin-Robo-com-Blender-e-Sistemas-Embarcados/blob/main/Demonstracao.gif) |
 
+## SBESC 2025 — Embedded Systems Competition (ESC)
+
+Apresentei o **BitControl**, um controle físico para o Blender baseado no RP2040. Quando o usuário alterna entre os modos Objeto, Edição e Escultura, o complemento detecta a mudança e atualiza os atalhos dos botões automaticamente. O controle envia os atalhos por USB HID e recebe as mudanças de perfil por USB CDC.
+
 ## Eletrônica e IoT
 
 - **[Shield para BitDogLab](https://github.com/tiagocopelli/Shield-BitDogLab)** — Placa de expansão para prototipagem com entradas e saídas adicionais, controle de motores CC e comunicação USB–TTL.
 - **[Placa com ESP8266](https://github.com/tiagocopelli/Placa-ESP8266-Modelo-2)** — Projeto de circuito impresso no EasyEDA, do esquema elétrico ao roteamento das trilhas.
 - **[AeroNode DePIN](https://github.com/tiagocopelli/AeroNode-DePIN)** — Projeto de hackathon que integra telemetria ambiental do ESP32 a contratos inteligentes para registrar dados de qualidade do ar.
+
+## Competências técnicas
+
+| Área | Tecnologias e ferramentas |
+| --- | --- |
+| Linguagens | C, C++, Python, Object Pascal, Fortran, Assembly Xtensa e Solidity |
+| Microcontroladores | ESP32, ESP8266, STM32 e RP2040 |
+| Sistemas embarcados | FreeRTOS, ESP-IDF, Pico SDK e TinyUSB |
+| Comunicação | UART, SPI, I²C, USB HID/CDC, Bluetooth Low Energy (BLE), TCP e UDP |
+| Eletrônica | EasyEDA, projeto de placas de circuito impresso (PCBs), sensores e atuadores |
+| Desenvolvimento | Git, GitHub, Docker, CMake e VS Code |
+| Modelagem 3D | Blender e sua API Python |
+| Blockchain | Solidity, Foundry e contratos inteligentes |
