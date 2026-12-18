@@ -4,7 +4,7 @@
 
 Desenvolvo firmware em C para microcontroladores como o ESP32 e o RP2040. Também crio aplicações para monitorar e controlar dispositivos em tempo real. Nos meus projetos, uso o FreeRTOS para coordenar tarefas e integro sensores e atuadores por meio de interfaces como I²C, SPI e UART.
 
-Concluí a **Residência Tecnológica em Desenvolvimento de Software Embarcado** pelo programa EmbarcaTech. Como projeto final, desenvolvi um gêmeo digital de um braço robótico. Criei um complemento em Python para o Blender que permite movimentar o braço físico pela interface 3D e acompanhar no modelo virtual os comandos enviados pelos botões da bancada.
+Concluí a **Residência Tecnológica em Desenvolvimento de Software Embarcado** pelo programa EmbarcaTech. Como projeto final, desenvolvi um gêmeo digital de um braço robótico. Criei um complemento em Python para o Blender que permite movimentar o braço físico pela interface 3D e acompanhar no modelo virtual os comandos enviados pelos botões da placa PCB.
 
 Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi. Atualmente, curso especialização em Mecatrônica na Unicamp.
 
