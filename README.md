@@ -2,9 +2,11 @@
 
 **Sistemas embarcados · Automação industrial · Desenvolvimento de software**
 
-Desenvolvo firmware e aplicações para controlar e monitorar dispositivos físicos. Meus projetos combinam eletrônica, programação de microcontroladores e interfaces que permitem observar o comportamento do sistema em tempo real.
+Desenvolvo firmware em C para microcontroladores como o ESP32 e o RP2040. Também crio aplicações para monitorar e controlar dispositivos em tempo real. Nos meus projetos, uso o FreeRTOS para coordenar tarefas e integro sensores e atuadores por meio de interfaces como I²C, SPI e UART.
 
-Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi. Concluí a residência EmbarcaTech em sistemas embarcados e curso especialização em Mecatrônica na Unicamp.
+Concluí a **Residência Tecnológica em Desenvolvimento de Software Embarcado** pelo programa EmbarcaTech. Como projeto final, desenvolvi um gêmeo digital de um braço robótico. Criei um complemento em Python para o Blender que permite movimentar o braço físico pela interface 3D e acompanhar no modelo virtual os comandos enviados pelos botões da bancada.
+
+Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi. Atualmente, curso especialização em Mecatrônica na Unicamp.
 
 [LinkedIn](https://www.linkedin.com/in/tiago-lauriano-copelli-6803692a3/) · [Todos os repositórios](https://github.com/tiagocopelli?tab=repositories)
 
