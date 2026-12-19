@@ -2,7 +2,9 @@
 
 **Sistemas embarcados · Automação industrial · Desenvolvimento de software**
 
-Desenvolvo firmware em C para microcontroladores como o ESP32 e o RP2040. Também crio aplicações para monitorar e controlar dispositivos em tempo real. Nos meus projetos, uso o FreeRTOS para coordenar tarefas e integro sensores e atuadores por meio de interfaces como I²C, SPI e UART.
+Desenvolvo firmware e aplicações para sistemas embarcados, automação industrial e Internet das Coisas (IoT), integrando hardware e software por meio de microcontroladores, sensores, atuadores e sistemas de comunicação.
+
+Tenho experiência em projetos com ESP32, RP2040, STM32, C/C++, FreeRTOS e Python, incluindo controle de motores, gêmeos digitais, desenvolvimento de placas eletrônicas e interfaces de supervisão.
 
 Concluí a **Residência Tecnológica em Desenvolvimento de Software Embarcado** pelo programa EmbarcaTech. Como projeto final, desenvolvi um gêmeo digital de um braço robótico. Criei um complemento em Python para o Blender que permite movimentar o braço físico pela interface 3D e acompanhar no modelo virtual os comandos enviados pelos botões da placa PCB.
 
