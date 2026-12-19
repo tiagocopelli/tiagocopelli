@@ -8,7 +8,7 @@ Concluí a **Residência Tecnológica em Desenvolvimento de Software Embarcado**
 
 Na **Residência Tecnológica em Desenvolvimento Web3**, participo da criação de uma plataforma de inspeção e conformidade de ativos industriais. O projeto usa blockchain e contratos inteligentes para rastrear o histórico das inspeções e verificar a integridade dos registros.
 
-Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi. Atualmente, curso especialização em Mecatrônica na Unicamp.
+Sou técnico em Mecatrônica pelo SENAI e tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade Anhembi Morumbi. Atualmente, curso a especialização em Mecatrônica na Unicamp e a Licenciatura em Computação na Universidade Estadual de Londrina (UEL).
 
 [LinkedIn](https://www.linkedin.com/in/tiago-lauriano-copelli-6803692a3/) · [Todos os repositórios](https://github.com/tiagocopelli?tab=repositories)
 
